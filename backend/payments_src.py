@@ -233,7 +233,7 @@ def create_order_page():
         }
 
         tx_ref = f"order_{datetime.now().strftime('%Y%m%d%H%M%S')}"
-        allowed_origins = os.getenv('ALLOWED_ORIGINS', 'http://localhost:3000')
+        allowed_origins = os.getenv('url')
         payment_data = {
             "tx_ref": tx_ref,
             "amount": total_amount,
