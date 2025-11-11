@@ -1,3 +1,51 @@
 # Default ignored files
 /shelf/
 /workspace.xml
+# Environment & Secrets
+.env
+*.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.venv2/
+*.egg-info/
+dist/
+build/
+
+# Database
+*.db
+*.sqlite3
+instance/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend (if needed)
+zebrastore-frontend/node_modules/
+zebrastore-frontend/build/
