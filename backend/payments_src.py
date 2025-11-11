@@ -233,11 +233,12 @@ def create_order_page():
         }
 
         tx_ref = f"order_{datetime.now().strftime('%Y%m%d%H%M%S')}"
+        allowed_origins = os.getenv('ALLOWED_ORIGINS', 'http://localhost:3000')
         payment_data = {
             "tx_ref": tx_ref,
             "amount": total_amount,
             "currency": "NGN",
-            "redirect_url": "http://localhost:3000/payment-callback",
+            "redirect_url": f"{allowed_origins}/payment-callback",
             "payment_options": "card,banktransfer",
             "customer": {
                 "email": data.get('email', current_user.email),
