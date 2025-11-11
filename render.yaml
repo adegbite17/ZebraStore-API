@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: zebrastore-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn run:app
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: SQLALCHEMY_DATABASE_URI
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: FLUTTERWAVE_SECRET_KEY
+        sync: false
+      - key: FLUTTERWAVE_PUBLIC_KEY
+        sync: false
+      - key: FLUTTERWAVE_BASE_URL
+        value: https://api.flutterwave.com/v3
+      - key: SQLALCHEMY_TRACK_MODIFICATIONS
+        value: False
+      - key: JWT_ACCESS_TOKEN_EXPIRES
+        value: "86400"
+      - key: JWT_TOKEN_LOCATION
+        value: headers
+      - key: JWT_HEADER_NAME
+        value: Authorization
+      - key: JWT_HEADER_TYPE
+        value: Bearer
+      - key: JWT_IDENTITY_CLAIM
+        value: sub
+      - key: SMTP_SERVER
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "587"
+      - key: EMAIL_USER
+        sync: false
+      - key: EMAIL_PASSWORD
+        sync: false
+      - key: ALLOWED_ORIGINS
+        value: https://your-frontend-domain.com,http://localhost:3000
