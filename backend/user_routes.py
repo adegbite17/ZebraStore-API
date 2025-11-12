@@ -61,7 +61,7 @@ def register():
         # Create new user
         new_user = User(
             username=data['username'],
-            email=data['email'],
+            email=data['email'].lower(),
             firstname=data['firstname'],
             lastname=data['lastname'],
             address=data['address'],
