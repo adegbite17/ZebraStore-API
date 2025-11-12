@@ -65,7 +65,7 @@ def create_admin():
         # Create new admin user
         admin_user = User(
             username=username,
-            email=email,
+            email=email.lower(),
             firstname='admin',
             lastname='admin',
             address='admin',
