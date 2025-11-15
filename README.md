@@ -21,10 +21,13 @@ Screenshots
 <img width="960" height="539" alt="added_to_cart_successfully" src="https://github.com/user-attachments/assets/b6e928a8-26c2-4d1a-9536-655cea72f152" />
 <img width="960" height="540" alt="admin_dash_delete_product" src="https://github.com/user-attachments/assets/163d9569-3776-4991-ba1d-e98968bf30e8" />
 <img width="960" height="540" alt="admin_dash_edit" src="https://github.com/user-attachments/assets/c4a0c0df-c920-45aa-a2ca-e77ea67de6da" />
-<img width="960" height="540" alt="admin_dash_orderitem_details" src="https://github.com/user-attachments/assets/47dca0a0-d249-453d-8969-b08c1d9301e7" />
-<img width="960" height="540" alt="admin_dash_search_order" src="https://github.com/user-attachments/assets/9797012f-bde7-4611-aadb-3605be7c7153" />
+<img width="960" height="540" alt="admin_dash_orderitem_details" src="https://github.com/user-attachments/assets/cb3b1fb7-a5d5-41f2-930b-ceadcabe0b21" />
+
+<img width="960" height="540" alt="admin_dash_search_order" src="https://github.com/user-attachments/assets/451fd18d-5784-4ab8-a5dd-5f95481454c8" />
+
 <img width="960" height="540" alt="admin_dash_update" src="https://github.com/user-attachments/assets/0fdd83c1-a962-4222-8a45-14fb04757215" />
-<img width="960" height="540" alt="admin_dash_update_orderstatus" src="https://github.com/user-attachments/assets/37b308f6-39b6-405a-a1e7-ea45ece7f36a" />
+<img width="960" height="540" alt="admin_dash_update_orderstatus" src="https://github.com/user-attachments/assets/875a12b0-871e-42c2-8ed7-6e91667f5e1b" />
+
 <img width="960" height="540" alt="admin_login" src="https://github.com/user-attachments/assets/458e85b9-8762-402d-8668-183c4f018478" />
 <img width="960" height="540" alt="admindashboard" src="https://github.com/user-attachments/assets/b0a148e3-40d2-4550-810d-7baab997c1c8" />
 <img width="960" height="540" alt="after_login" src="https://github.com/user-attachments/assets/dda553e8-7987-43f7-843a-97dc8197a5be" />
