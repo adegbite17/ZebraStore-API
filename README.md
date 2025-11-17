@@ -1,7 +1,7 @@
 ZebraStore (React + Flask)
 Full‑stack ecommerce sample with a React frontend and Flask API backend.
 Live app: https://zebra-store.net/
-Backend (Render): https://zebrastore-api.onrender.com/api
+Backend (Render): https://zebrastore-api.onrender.com/
 Monorepo layout
 backend/ — Flask API (auth, products, orders, password reset, paymentgateway, cart)
 zebrastore-frontend/ — React app (MUI, routing, API client)
