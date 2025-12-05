@@ -62,6 +62,9 @@ pip install -r requirements.txt
 # set env (PowerShell)
 $Env:FLASK_ENV="development"
 # run
+frontend: cd zebrastore-frontend
+npm start
+backend: root directory
 python run.py
 Default server runs on http://127.0.0.1:5000.
 # .env.example
