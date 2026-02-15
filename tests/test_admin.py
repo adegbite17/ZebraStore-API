@@ -14,20 +14,20 @@ def client():
     # database_path = r'C:\Users\USER\sqlite\fazemart.db'
     # app.config['SQLALCHEMY_DATABASE_URI'] = f'sqlite:///{database_path}'
     app.config['SQLALCHEMY_DATABASE_URI'] = os.getenv('DATABASE_URL')
-    app.config['SECRET_KEY'] = 'c6f444bd3ed1'
-    app.config['FLUTTERWAVE_SECRET_KEY'] = 'FLWSECK_TEST-c559611b2da9d557e7854416e17cb208-X'
+    app.config['SECRET_KEY'] = 'secretkey
+    app.config['FLUTTERWAVE_SECRET_KEY'] = 'secret_key'
     with app.test_client() as client:
         with app.app_context():
             db.create_all()
             # Test data
             admin = User(
                 email="admin@example.com", firstname="Admin", lastname="User",
-                address="123 Admin St", username="admin", is_admin=True, phone='08180246587'
+                address="123 Admin St", username="admin", is_admin=True, phone='08180292902'
             )
             admin.set_password("adminpass")  # Use password setter instead of set_password()
             user = User(
                 email="user@example.com", firstname="Regular", lastname="User",
-                address="456 User St", username="user", is_admin=False, phone='08107822251'
+                address="456 User St", username="user", is_admin=False, phone='08108399302'
             )
             user.set_password("userpass")  # Use password setter
             db.session.add_all([admin, user])
