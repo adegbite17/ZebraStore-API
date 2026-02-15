@@ -16,13 +16,13 @@ class TestBase(TestCase):
         # database_path = r'C:\Users\USER\sqlite\fazemart.db'
         # app.config['SQLALCHEMY_DATABASE_URI'] = f'sqlite:///{database_path}'
         app.config['SQLALCHEMY_DATABASE_URI'] = os.getenv('DATABASE_URL')
-        app.config['SECRET_KEY'] = 'c6f444bd3ed1'
-        app.config['FLUTTERWAVE_SECRET_KEY'] = 'FLWSECK_TEST-c559611b2da9d557e7854416e17cb208-X'
-        app.config['FLUTTERWAVE_PUBLIC_KEY'] = 'FLWPUBK_TEST-94f249780c523996043addef2efe367c-X'
+        app.config['SECRET_KEY'] = 'secretkey'
+        app.config['FLUTTERWAVE_SECRET_KEY'] = 'secretkey'
+        app.config['FLUTTERWAVE_PUBLIC_KEY'] = 'secretkey'
 
         app.config['FLUTTERWAVE_BASE_URL'] = 'https://api.flutterwave.com/v3'
         app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
-        app.config['JWT_SECRET_KEY'] = 'c3dfa3abce72222115a0c31dc73ad885'
+        app.config['JWT_SECRET_KEY'] = 'secretkey'
         return app
 
     def setUp(self):
@@ -34,7 +34,7 @@ class TestBase(TestCase):
             username="johndoe",
             email="john@example.com",
             address="123 Test St",
-            phone='08148827209'
+            phone='0818830002'
         )
         self.user.set_password("password123")  # Assuming set_password hashes the password
         db.session.add(self.user)
@@ -100,7 +100,7 @@ class TestAPI(TestBase):
             'email': 'jane@example.com',
             'address': '456 Test St',
             'password': 'password456',
-            'phone': '08148827209'
+            'phone': '08189987890'
         }
         response = self.client.post('/signup', data=json.dumps(data), content_type='application/json')
         self.assertEqual(response.status_code, 201)
@@ -121,7 +121,7 @@ class TestAPI(TestBase):
             'email': 'john@example.com',
             'address': '123 Test St',
             'password': 'password123',
-            'phone': '08180246587'
+            'phone': '08187809899'
         }
         response = self.client.post('/signup', data=json.dumps(data), content_type='application/json')
         self.assertEqual(response.status_code, 400)
@@ -155,7 +155,7 @@ class TestAPI(TestBase):
     def test_profile_update(self):
         token = self.get_token()
         headers = {'Authorization': f'Bearer {token}'}
-        data = {'username': 'johnupdated', 'email': 'john.updated@example.com', 'password': 'Deboye10'}
+        data = {'username': 'johnupdated', 'email': 'john.updated@example.com', 'password': 'password'}
         response = self.client.put(f'/profile/{self.user.id}', data=json.dumps(data), headers=headers,
                                    content_type='application/json')
         self.assertEqual(response.status_code, 200)
